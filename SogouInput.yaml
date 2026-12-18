@@ -1,5 +1,4 @@
 payload:
-  - DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - DOMAIN-SUFFIX,beacon.qq.com
   - DOMAIN-SUFFIX,get.sogou.com
   - DOMAIN-SUFFIX,ime.sogou.com
@@ -12,5 +11,5 @@ payload:
   - USER-AGENT,SogouInput
   - USER-AGENT,com.sogou.sogouinput.BaseKeyboard
   - PROCESS-NAME,SogouInput
-  - PROCESS-NAME,SogouTaskManager
   - PROCESS-NAME,SogouServices
+  - PROCESS-NAME,SogouTaskManager
